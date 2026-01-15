@@ -1,0 +1,85 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Phone container */
+#phoneMode {
+  background: #fff;
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* Stats */
+#stats p {
+  font-size: 18px;
+  margin: 8px 0;
+}
+
+/* Popcat image */
+#popcatContainer {
+  margin: 20px 0;
+}
+
+#popcat {
+  width: 200px;
+  max-width: 80%;
+  cursor: pointer;
+  user-select: none;
+  touch-action: manipulation;
+  border-radius: 20px;
+  transition: transform 0.1s;
+}
+
+#popcat:active {
+  transform: scale(0.95);
+}
+
+/* Buttons */
+#buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+#buttons button {
+  padding: 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 15px;
+  background: #ffcc00;
+  color: #000;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#buttons button:hover {
+  background: #ffdb4d;
+}
+
+@media (max-width: 350px) {
+  #popcat {
+    width: 160px;
+  }
+
+  #buttons button {
+    font-size: 16px;
+    padding: 12px;
+  }
+}
